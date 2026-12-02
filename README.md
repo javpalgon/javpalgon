@@ -16,7 +16,7 @@ Este curso 2026/2027 lo combino con el Máster Universitario en Inteligencia Art
 
 <img src="assets/brand/stack.svg" width="100%" alt="Stack: Python, FastAPI, Django, LangChain, GraphRAG, Groq, Ollama, n8n, Power Automate, PostgreSQL, Neo4j, Redis, Docker y Git.">
 
-<img src="assets/brand/work.svg" width="100%" alt="Proyectos: Noctua, un GraphRAG sobre Neo4j explicado en el TFG, que cerré con un 9,6; StreetAsk; LunarLander, un DQN en PyTorch.">
+<img src="assets/brand/work.svg" width="100%" alt="Proyectos: Noctua, plataforma B2B para que una pyme genere un asistente experto en su negocio, nota 9,6; LunarLander, agente DQN; StreetAsk, app móvil; Viajes Simblia, web en producción.">
 
 [Noctua](https://github.com/javpalgon/Noctua) · [StreetAsk](https://github.com/StreetAsk-ISPP/ISPP-G10) · [Viajes Simblia](https://simbliaviajes.com/) · [LunarLander](https://github.com/darzafrui/ModuloLunarIA) · [Criptografía unimodular](https://github.com/javpalgon/Demostracion-de-la-Criptografia-Unimodular)
 
