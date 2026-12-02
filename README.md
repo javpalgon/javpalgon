@@ -6,9 +6,9 @@ El texto de presentación se edita aquí. Los tableros están en assets/brand/.
 
 <img src="assets/brand/hero.svg" width="100%" alt="Javier Pallarés, desarrollador de software junior. IA generativa y agentes aplicados a procesos de negocio. Sevilla, AGQ Labs, máster en IA en la UAX.">
 
-Trabajo en AGQ Labs, en Sevilla. Empecé en febrero de 2026 en prácticas y en julio pasé a plantilla. Desarrollo software, automatizo procesos con n8n, Python y Power Automate, y voy metiendo agentes de IA en tareas del día a día. Me gusta entender cómo funciona un proceso antes de automatizarlo.
+Trabajo en AGQ Labs, en Sevilla, como desarrollador de software junior. Empecé como becario y, al acabar las prácticas, me quedé con el equipo. Desarrollamos, desplegamos y mantenemos software, automatizamos procesos (n8n, Python, Power Automate) e integramos agentes de IA en flujos reales de negocio.
 
-Este curso estoy en el Máster en Inteligencia Artificial de la UAX, después de terminar el grado de Ingeniería del Software en la Universidad de Sevilla.
+Este curso 2026/2027 estoy con el Máster Universitario en Inteligencia Artificial en la UAX. El grado de Ingeniería del Software lo terminé en la Universidad de Sevilla.
 
 <img src="assets/brand/focus.svg" width="100%" alt="Áreas: software, IA aplicada, agentes y automatización de procesos.">
 
