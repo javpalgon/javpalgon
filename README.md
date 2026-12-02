@@ -4,13 +4,13 @@ Carbón #17191C · Negro #101114 · Blanco #F2F0EA · Terracota #D66B43 · Gris 
 El texto de presentación se edita aquí. Los tableros están en assets/brand/.
 -->
 
-<img src="assets/brand/hero.svg" width="100%" alt="Javier Pallarés, desarrollador de software junior. IA generativa y agentes aplicados a procesos de negocio. Sevilla, AGQ Labs, máster en IA en la UAX.">
+<img src="assets/brand/hero.svg" width="100%" alt="Javier Pallarés, desarrollador de software junior. IA, agentes y harness engineering en flujos reales de negocio. Sevilla, AGQ Labs, máster en IA en la UAX.">
 
-Trabajo en AGQ Labs, en Sevilla, como desarrollador de software junior. Empecé como becario y, al acabar las prácticas, me quedé con el equipo. Desarrollamos, desplegamos y mantenemos software, automatizamos procesos (n8n, Python, Power Automate) e integramos agentes de IA en flujos reales de negocio.
+Trabajo en AGQ Labs, en Sevilla, como desarrollador de software junior. Empecé como becario y, al acabar las prácticas, me quedé con el equipo. Desarrollamos, desplegamos y mantenemos software, y ahora mismo lo que más hago es agentic systems: meter agentes de IA en flujos reales de negocio, con n8n, Python y Power Automate. Me interesa el arnés del agente, no solo el modelo: el contexto que ve, las herramientas que puede usar y el proceso en el que tiene que encajar. A eso se le está llamando harness engineering.
 
-Este curso 2026/2027 estoy con el Máster Universitario en Inteligencia Artificial en la UAX. El grado de Ingeniería del Software lo terminé en la Universidad de Sevilla.
+Este curso 2026/2027 lo combino con el Máster Universitario en Inteligencia Artificial en la UAX. El grado de Ingeniería del Software lo terminé en la Universidad de Sevilla.
 
-<img src="assets/brand/focus.svg" width="100%" alt="Áreas: software, IA aplicada, agentes y automatización de procesos.">
+<img src="assets/brand/focus.svg" width="100%" alt="Áreas: software engineering, applied AI y GraphRAG, agentic systems y harness, automatización con n8n y Power Automate.">
 
 <img src="assets/brand/stack.svg" width="100%" alt="Stack: Python, FastAPI, Django, LangChain, GraphRAG, Groq, Ollama, n8n, Power Automate, PostgreSQL, Neo4j, Redis, Docker y Git.">
 
