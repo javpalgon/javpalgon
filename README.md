@@ -18,8 +18,8 @@ Este curso 2026/2027 lo combino con el Máster Universitario en Inteligencia Art
 
 <img src="assets/brand/work.svg" width="100%" alt="Proyectos: Noctua, plataforma B2B para que una pyme genere un asistente experto en su negocio, nota 9,6; LunarLander, agente DQN; StreetAsk, app móvil; Viajes Simblia, web en producción.">
 
-[Noctua](https://github.com/javpalgon/Noctua) · [StreetAsk](https://github.com/StreetAsk-ISPP/ISPP-G10) · [Viajes Simblia](https://simbliaviajes.com/) · [LunarLander](https://github.com/darzafrui/ModuloLunarIA) · [Criptografía unimodular](https://github.com/javpalgon/Demostracion-de-la-Criptografia-Unimodular)
-
 <img src="assets/brand/footer.svg" width="100%" alt="Javier Pallarés. Desarrollador de software junior. Sevilla.">
+
+Por si quieres verlo: el repo de [Noctua](https://github.com/javpalgon/Noctua), [LunarLander](https://github.com/darzafrui/ModuloLunarIA) con Darío, [StreetAsk](https://github.com/StreetAsk-ISPP/ISPP-G10), la web de [Viajes Simblia](https://simbliaviajes.com/) y la [criptografía unimodular](https://github.com/javpalgon/Demostracion-de-la-Criptografia-Unimodular).
 
 [LinkedIn](https://www.linkedin.com/in/javier-pallares-gonzalez-543b77398/)
